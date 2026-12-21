@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 48" width="68" height="48">
+  <!-- aliyounes.dev/favicon.svg?v=4 -->
+  <svg x="23" y="4" width="22" height="22" viewBox="0 0 512 512">
+    <path d="M0 0H512V392L392 512H0Z" fill="#fcee0a"/>
+    <path d="M49.79 381.52L141.6 130.48L186.07 130.48L277.88 381.52L228.39 381.52L207.94 325.93L119.72 325.93L99.28 381.52L49.79 381.52M130.84 285.77L197.19 285.77L163.83 190.37L163.12 190.37L130.84 285.77M325.93 381.52L325.93 278.95L236.63 130.48L290.07 130.48L349.96 233.41L350.68 233.41L410.57 130.48L464 130.48L374.7 278.95L374.7 381.52L325.93 381.52" fill="#0a0a0c"/>
+  </svg>
+  <text x="34" y="42" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="500" fill="#c9d1d9">Portfolio</text>
+</svg>
